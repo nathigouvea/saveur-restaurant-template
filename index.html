@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saveur – Restaurant & Café Template</title>
+  <meta name="description" content="An elegant dining experience in the heart of the city. Reserve your table today."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <nav class="nav" role="navigation">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Home">Saveur</a>
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a href="#reserve">Reserve</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#reserve" class="btn btn-gold">Reserve a table</a>
+      <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav-mobile">
+      <a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#reserve">Reserve</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content fade-up">
+        <span class="hero-tag">Est. 2019 · Porto</span>
+        <h1>Where every dish<br>tells a story.</h1>
+        <p>Modern Portuguese cuisine crafted from the finest seasonal ingredients. A culinary experience unlike any other.</p>
+        <div class="hero-actions">
+          <a href="#reserve" class="btn btn-gold btn-lg">Reserve your table</a>
+          <a href="#menu" class="btn btn-ghost-white btn-lg">Explore the menu</a>
+        </div>
+        <div class="hero-hours">
+          <span>Mon–Sat: 12pm–10pm</span>
+          <span class="divider">·</span>
+          <span>Sun: 12pm–8pm</span>
+          <span class="divider">·</span>
+          <a href="tel:+351911234567">+351 911 234 567</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">Scroll</div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-header fade-up">
+          <span class="section-eyebrow">Our Menu</span>
+          <h2>A taste of the season</h2>
+          <p>We change our menu with the seasons, always following what's best from local producers and fishermen.</p>
+        </div>
+        <div class="menu-tabs fade-up">
+          <button class="menu-tab active" data-menu="starters">Starters</button>
+          <button class="menu-tab" data-menu="mains">Mains</button>
+          <button class="menu-tab" data-menu="desserts">Desserts</button>
+          <button class="menu-tab" data-menu="drinks">Drinks</button>
+        </div>
+        <div class="menu-grid" id="menu-starters">
+          <div class="menu-item fade-up"><div class="menu-item-info"><h3>Bacalhau à Brás Croquettes</h3><p>Salt cod, potato, egg, olives. Served with lemon aioli.</p></div><span class="menu-price">€11</span></div>
+          <div class="menu-item fade-up"><div class="menu-item-info"><h3>Amêijoas Bulhão Pato</h3><p>Clams in white wine, garlic, coriander, and butter.</p></div><span class="menu-price">€14</span></div>
+          <div class="menu-item fade-up"><div class="menu-item-info"><h3>Soup of the Day</h3><p>Ask your server. Always seasonal, always homemade.</p></div><span class="menu-price">€7</span></div>
+          <div class="menu-item fade-up"><div class="menu-item-info"><h3>Presunto & Queijo Board</h3><p>Selection of Portuguese cured meats and regional cheeses.</p></div><span class="menu-price">€18</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story-section" id="story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-visual fade-up" aria-hidden="true">
+            <div class="story-img story-img-1"></div>
+            <div class="story-img story-img-2"></div>
+          </div>
+          <div class="story-content fade-up">
+            <span class="section-eyebrow">Our Story</span>
+            <h2>Born from a love of honest food.</h2>
+            <p>Saveur was born in 2019 from a simple conviction: the best ingredients, treated simply, create extraordinary meals. Our chef spent fifteen years training in Porto, Paris, and Tokyo before coming home to open a restaurant that feels like a hug.</p>
+            <p>We source our fish daily from fishermen in Matosinhos. Our vegetables come from a family farm in Douro. Our wine list is entirely Portuguese. Everything else follows from there.</p>
+            <div class="story-stats">
+              <div class="story-stat"><span class="stat-num">5yr</span><span class="stat-label">Open since 2019</span></div>
+              <div class="story-stat"><span class="stat-num">12</span><span class="stat-label">Local producers</span></div>
+              <div class="story-stat"><span class="stat-num">4.9★</span><span class="stat-label">Google rating</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+      <div class="gallery-grid" aria-label="Restaurant gallery">
+        <div class="gallery-item gi-1" aria-hidden="true"></div>
+        <div class="gallery-item gi-2" aria-hidden="true"></div>
+        <div class="gallery-item gi-3" aria-hidden="true"></div>
+        <div class="gallery-item gi-4" aria-hidden="true"></div>
+        <div class="gallery-item gi-5" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- RESERVE -->
+    <section class="reserve-section" id="reserve">
+      <div class="container">
+        <div class="reserve-inner fade-up">
+          <div class="reserve-text">
+            <span class="section-eyebrow">Reservations</span>
+            <h2>Join us for an evening to remember.</h2>
+            <p>We recommend booking at least 48 hours in advance. For groups of 8 or more, please call us directly.</p>
+            <div class="reserve-contact">
+              <a href="tel:+351911234567">+351 911 234 567</a>
+              <a href="mailto:reservations@saveur.pt">reservations@saveur.pt</a>
+            </div>
+          </div>
+          <form class="reserve-form" aria-label="Reservation form">
+            <div class="form-row">
+              <div class="form-group"><label for="name">Full name</label><input type="text" id="name" placeholder="Ana Silva" required/></div>
+              <div class="form-group"><label for="email">Email</label><input type="email" id="email" placeholder="ana@email.com" required/></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label for="date">Date</label><input type="date" id="date" required/></div>
+              <div class="form-group"><label for="time">Time</label>
+                <select id="time" required>
+                  <option value="">Select time</option>
+                  <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                  <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group"><label for="guests">Number of guests</label>
+              <select id="guests" required>
+                <option value="">Select</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option>
+                <option>5</option><option>6</option><option>7</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="notes">Special requests (optional)</label><textarea id="notes" rows="3" placeholder="Allergies, celebrations, dietary requirements..."></textarea></div>
+            <button type="submit" class="btn btn-gold btn-full">Request reservation</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">Saveur</a>
+        <p>Modern Portuguese cuisine.<br>Porto, Portugal.</p>
+        <div class="footer-hours">
+          <p>Mon–Sat: 12pm–10pm</p>
+          <p>Sunday: 12pm–8pm</p>
+        </div>
+      </div>
+      <div class="footer-info">
+        <div class="footer-col"><h4>Visit us</h4><p>Rua das Flores 42<br>4050-262 Porto<br>Portugal</p></div>
+        <div class="footer-col"><h4>Contact</h4><a href="tel:+351911234567">+351 911 234 567</a><a href="mailto:hello@saveur.pt">hello@saveur.pt</a></div>
+        <div class="footer-col"><h4>Follow</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">TripAdvisor</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2026 Saveur Restaurant. All rights reserved.</p></div>
+  </footer>
+  <script src="main.js" defer></script>
+</body>
+</html>
